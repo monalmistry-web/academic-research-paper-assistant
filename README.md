@@ -25,17 +25,17 @@ It supports both Traditional RAG and Agentic RAG, allowing users to explore diff
 ## Application Screenshots
 
 ### Main Application
-![Main Application](docs/screenshots/main-application.png)
+![Main Application](docs/main-application.png)
 
 ### Traditional RAG
-![Traditional RAG Configuration](docs/screenshots/traditional-rag-configuration.png)
+![Traditional RAG Configuration](docs/traditional-rag-configuration.png)
 
-![Traditional RAG Answer](docs/screenshots/traditional-rag-answer.png)
+![Traditional RAG Answer](docs/traditional-rag-answer.png)
 
 ### Agentic RAG
-![Agentic RAG Configuration](docs/screenshots/agentic-rag-configuration.png)
+![Agentic RAG Configuration](docs/agentic-rag-configuration.png)
 
-![Agentic RAG Answer](docs/screenshots/agentic-rag-answer.png)
+![Agentic RAG Answer](docs/agentic-rag-answer.png)
 
 ### FastAPI Documentation
 ![FastAPI Swagger UI](docs/screenshots/fastapi-swagger-ui.png)
