@@ -38,7 +38,7 @@ It supports both Traditional RAG and Agentic RAG, allowing users to explore diff
 ![Agentic RAG Answer](docs/agentic-rag-answer.png)
 
 ### FastAPI Documentation
-![FastAPI Swagger UI](docs/screenshots/fastapi-swagger-ui.png)
+![FastAPI Swagger UI](docs/fastapi-swagger-ui.png)
 
 ## Technology Stack
 
